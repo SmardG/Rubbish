@@ -1,0 +1,6 @@
+{
+  "name": "Changelog",
+  "description": "Log the change of world$(p)(Same of the Changelog on Modrinth）$(p) Legend: $(li)$(7) General content /$$(li) Important content (features that have an impact on the current edition)",
+  "icon": "minecraft:clock",
+  "sortnum": 3
+}

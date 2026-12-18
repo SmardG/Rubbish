@@ -1,0 +1,28 @@
+{
+  "name": "石匠",
+  "icon": "minecraft:stonecutter",
+  "category": "patchouli:trade",
+  "advancement": "minecraft:adventure/trade",
+  "pages": [
+    {
+      "type": "entity",
+      "entity": "minecraft:villager{VillagerData:{profession:'minecraft:mason',level:5,type:'minecraft:plains'}}",
+      "rotate": false,
+      "text": "“什么？偷了几颗钻石？”"
+    },
+    {
+      "type": "trade",
+      "sell": "出售",
+      "sell1": "minecraft:copper_ingot",
+      "sell2": "minecraft:iron_ingot",
+      "sell3": "minecraft:gold_ingot",
+      "sell4": "minecraft:amethyst_shard",
+      "sell5": "minecraft:diamond",
+      "sell6": "minecraft:netherite_scrap",
+      "rec": "回收",
+      "rec1": "minecraft:cobblestone",
+      "rec2": "minecraft:emerald",
+      "rec3": "minecraft:obsidian"
+    }
+  ]
+}

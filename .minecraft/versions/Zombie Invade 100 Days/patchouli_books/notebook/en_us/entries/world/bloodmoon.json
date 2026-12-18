@@ -1,0 +1,19 @@
+{
+  "name": "Blood Moon",
+  "icon": "biomesoplenty:eyebulb",
+  "category": "patchouli:world",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "entity",
+      "entity": "minecraft:zombie{HandItems:[{id:'spartanweaponry:netherite_greatsword',Count:1b,tag:{Enchantments:[{}]}},{}],ArmorItems:[{id:'minecraft:netherite_boots',Count:1b,tag:{Enchantments:[{}]}},{id:'minecraft:netherite_leggings',Count:1b,tag:{Enchantments:[{}]}},{id:'minecraft:netherite_chestplate',Count:1b,tag:{Enchantments:[{}]}},{id:'minecraft:netherite_helmet',Count:1b,tag:{Enchantments:[{}]}}]}",
+      "rotate": false,
+      "text": "$(4)$(l)\"This is going to be a terrible night...\"/$"
+    },
+    {
+      "type": "title_text",
+      "title": "Blood Moon Mechanics",
+      "text": "$(li)First occur on day 20~22, next occur about 10 days and more frequently later; Will definitely occur on day 95-100.$(br)$(li)Sleeping will not able to skip the night during it; On other nights, all players must be sleeping to skip the night.$(br)$(li)If Vignette is turned off, the red border effect will not be shown."
+    }
+  ]
+}

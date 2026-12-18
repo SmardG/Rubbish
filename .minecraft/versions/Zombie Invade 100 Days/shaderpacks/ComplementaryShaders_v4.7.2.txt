@@ -1,0 +1,7 @@
+#Wed Nov 26 13:45:03 HKT 2025
+AO=false
+MIN_LIGHT=128
+REFLECTION_SPECULAR=false
+WATER_TYPE=2
+shadowDistance=96.0
+shadowMapResolution=1024

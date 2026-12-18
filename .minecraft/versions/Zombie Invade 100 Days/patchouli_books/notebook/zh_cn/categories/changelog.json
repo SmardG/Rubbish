@@ -1,0 +1,6 @@
+{
+  "name": "更新日志",
+  "description": "记录世界修改的历史$(p)（与 Modrinth 页面的 Changelog 内容一致）$(p)图例：$(li)$(7)普通内容/$$(li)重点内容（对当前版本有影响的特性）",
+  "icon": "minecraft:clock",
+  "sortnum": 3
+}

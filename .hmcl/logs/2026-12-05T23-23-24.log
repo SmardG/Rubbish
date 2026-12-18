@@ -1,0 +1,112 @@
+[23:23:25] [@.util.SelfDependencyPatcher.patch/INFO] Missing JavaFX dependencies, attempting to patch in missing classes
+[23:23:28] [@.util.SelfDependencyPatcher.fetchDependencies/INFO] Downloading https://mirrors.cloud.tencent.com/nexus/repository/maven-public/org/openjfx/javafx-base/21.0.8/javafx-base-21.0.8-win.jar
+[23:23:31] [@.util.SelfDependencyPatcher.fetchDependencies/INFO] Downloading https://mirrors.cloud.tencent.com/nexus/repository/maven-public/org/openjfx/javafx-graphics/21.0.8/javafx-graphics-21.0.8-win.jar
+[23:23:31] [@.util.SelfDependencyPatcher.fetchDependencies/INFO] Downloading https://mirrors.cloud.tencent.com/nexus/repository/maven-public/org/openjfx/javafx-controls/21.0.8/javafx-controls-21.0.8-win.jar
+[23:23:31] [@.util.SelfDependencyPatcher.loadFromCache/INFO]  - Loading dependencies...
+[23:23:32] [@.util.SelfDependencyPatcher.patch/INFO]  - Done!
+[23:23:32] [@.Launcher.main/INFO] *** HMCL 3.16.3 ***
+[23:23:32] [@.Launcher.main/INFO] Operating System: Windows 10 22H2 10.0.19045.6456
+[23:23:32] [@.Launcher.main/INFO] Processor Identifier: Intel64 Family 6 Model 165 Stepping 3, GenuineIntel
+[23:23:32] [@.Launcher.main/INFO] System Architecture: x86-64
+[23:23:32] [@.Launcher.main/INFO] Native Encoding: GB18030
+[23:23:32] [@.Launcher.main/INFO] JNU Encoding: GBK
+[23:23:32] [@.Launcher.main/INFO] Code Page: 936
+[23:23:32] [@.Launcher.main/INFO] Java Architecture: x86-64
+[23:23:32] [@.Launcher.main/INFO] Java Version: 21.0.11, Oracle Corporation
+[23:23:32] [@.Launcher.main/INFO] Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+[23:23:32] [@.Launcher.main/INFO] Java Home: E:\smard\Java21
+[23:23:32] [@.Launcher.main/INFO] Current Directory: E:\Rubbish
+[23:23:32] [@.Launcher.main/INFO] HMCL User Home: C:\Users\Administrator\AppData\Roaming\.hmcl
+[23:23:32] [@.Launcher.main/INFO] HMCL Local Home: E:\Rubbish\.hmcl
+[23:23:32] [@.Launcher.main/INFO] HMCL Jar Path: E:\Rubbish\HMCL-3.16.3.exe
+[23:23:32] [@.Launcher.main/INFO] HMCL Log File: E:\Rubbish\.hmcl\logs\2026-12-05T23-23-24.log
+[23:23:32] [@.Launcher.main/INFO] JVM Max Memory: 1024 MiB
+[23:23:32] [@.Launcher.main/INFO] Metaspace: 20.83 MiB
+[23:23:32] [@.Launcher.main/INFO] Native Backend: JNA
+[23:23:32] [@.Launcher.main/INFO] Zlib Compatible: true
+[23:23:32] [@.util.platform.SystemInfo.initialize/INFO] System Info:
+ - CPU: Intel Core i3-10105F (4 Cores / 8 Threads)
+ - GPU: NVIDIA GeForce GT 1030 [Discrete]
+ - Memory: 9.24 GiB / 15.92 GiB (58%)
+[23:23:32] [@.Launcher.start/INFO] JavaFX Version: 21.0.8+2
+[23:23:32] [@.Launcher.start/INFO] Prism Pipeline: com.sun.prism.d3d.D3DPipeline
+[23:23:32] [@.Launcher.start/INFO] Dark Mode: false
+[23:23:32] [@.Launcher.start/INFO] Reduced Motion: false
+[23:23:32] [@.Launcher.start/INFO] Screens:
+ - Screen 1: 1920x1080 102dpi in 22" (0, 0, 1920, 1080)
+[23:23:33] [@.auth.authlibinjector.AuthlibInjectorExtractor.getArtifactInfo/INFO] No local authlib-injector found, extracting
+[23:23:33] [@.util.FileSaver.saveSync/INFO] Saving file E:\Rubbish\.hmcl\config\launcher-settings.json
+[23:23:33] [@.util.FileSaver.saveSync/INFO] Saving file E:\Rubbish\.hmcl\config\game-directories.json
+[23:23:33] [@.util.FileSaver.saveSync/INFO] Saving file E:\Rubbish\.hmcl\config\game-settings.json
+[23:23:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.GameRepository.refreshVersionsAsync(GameRepository.java:91)
+[23:23:33] [@.event.EventBus.fireEvent/INFO] RefreshingVersionsEvent [source=HMCLGameRepository [versions=null, baseDirectory=.minecraft]] gets fired
+[23:23:33] [@.event.EventBus.fireEvent/INFO] RefreshedVersionsEvent [source=HMCLGameRepository [versions=[], baseDirectory=.minecraft]] gets fired
+[23:23:33] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.GameRepository.refreshVersionsAsync(GameRepository.java:91)
+[23:23:33] [@.auth.authlibinjector.AuthlibInjectorServer.refreshMetadata/INFO] authlib-injector server metadata refreshed: https://littleskin.cn/api/yggdrasil/
+[23:23:33] [@.ui.Controllers.initialize/INFO] Start initializing application
+[23:23:33] [@.ui.Controllers.initialize/INFO] April Fools: false
+[23:23:33] [@.theme.Themes.getDefaultBrightness/INFO] Detecting system theme brightness
+[23:23:33] [@.theme.Themes.getDefaultBrightness/INFO] Detected system theme brightness: LIGHT
+[23:23:34] [@.setting.FontManager.<clinit>/INFO] Font: System
+[23:23:34] [@.java.JavaManager.searchPotentialJavaExecutables/TRACE] Finished Java lookup, found 3
+ - JDK 21.0.7 (x86-64, Microsoft): C:\Users\Administrator\AppData\Roaming\.hmcl\java\windows-x86_64\mojang-java-runtime-delta\bin\java.exe
+ - JDK 17.0.9 (x86-64, Microsoft): D:\smard\bin\java.exe
+ - JDK 21.0.11 (x86-64, Oracle Corporation): E:\smard\Java21\bin\java.exe
+[23:23:34] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.game.TexturesLoader.lambda$skinBinding$7(TexturesLoader.java:201)
+[23:23:34] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.auth.offline.Skin.load(Skin.java:111)
+[23:23:34] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.auth.offline.Skin.load(Skin.java:111)
+[23:23:35] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.game.TexturesLoader.lambda$skinBinding$7(TexturesLoader.java:201)
+[23:23:35] [@.util.FileSaver.saveSync/INFO] Saving file E:\Rubbish\.hmcl\cache\authlib-injector-server-metadata.json
+[23:23:35] [@.upgrade.IntegrityChecker.isSelfVerified/INFO] Successfully verified current JAR
+[23:23:35] [@.upgrade.UpdateChecker.lambda$requestCheckUpdate$2/INFO] Latest version (STABLE, preview=false) is [3.17.3 from https://hmcl.glavo.site/download/HMCL-3.17.3.jar]
+[23:23:35] [@.ui.construct.JFXDialogPane.push/INFO] JFXDialogPane@1b2350b9 [MessageDialogPane@2cc02fe1[styleClass=jfx-dialog-layout]]
+[23:23:35] [@.ui.Controllers.prepareVersionPage/INFO] Prepare the version page
+[23:23:38] [@.ui.construct.JFXDialogPane.pop/INFO] JFXDialogPane@1b2350b9 [], removed: true, object: MessageDialogPane@2cc02fe1[styleClass=jfx-dialog-layout]
+[23:23:39] [@.ui.Controllers.prepareDownloadPage/INFO] Prepare the download page
+[23:23:39] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.ui.download.VersionsPage.refresh(VersionsPage.java:116)
+[23:23:39] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x000001db90606d68@23712c8d
+[23:23:39] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x000001db90606d68@55bc8579
+[23:23:39] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: MultipleSourceVersionList.refreshAsync(task=org.jackhuang.hmcl.download.game.GameVersionList.refreshAsync(GameVersionList.java:57), index=0, all=2)
+[23:23:39] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameVersionList.refreshAsync(GameVersionList.java:57)
+[23:23:39] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.download.game.GameVersionList.refreshAsync(GameVersionList.java:56)
+[23:23:39] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: https://bmclapi2.bangbang93.com/mc/game/version_manifest.json
+[23:23:42] [@.ui.Controllers.prepareSettingsPage/INFO] Prepare the settings page
+[23:23:42] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: https://bmclapi2.bangbang93.com/mc/game/version_manifest.json
+[23:23:42] [@.ui.construct.Navigator.navigate/INFO] Navigate to LauncherSettingsPage@361b2a3b[styleClass=root gray-background]
+[23:23:42] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameVersionList.refreshAsync(GameVersionList.java:56)
+[23:23:42] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.download.game.GameVersionList.refreshAsync(GameVersionList.java:57)
+[23:23:42] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: MultipleSourceVersionList.refreshAsync(task=org.jackhuang.hmcl.download.game.GameVersionList.refreshAsync(GameVersionList.java:57), index=0, all=2)
+[23:23:42] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x000001db90606d68@55bc8579
+[23:23:42] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$19/TRACE] Executing task: org.jackhuang.hmcl.util.Lang.lambda$wrap$2(Lang.java:303)
+[23:23:42] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.util.Lang.lambda$wrap$2(Lang.java:303)
+[23:23:42] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.task.Task$UniCompose$$Lambda/0x000001db90606d68@23712c8d
+[23:23:42] [@.task.AsyncTaskExecutor.lambda$executeNormalTask$29/TRACE] Task finished: org.jackhuang.hmcl.ui.download.VersionsPage.refresh(VersionsPage.java:116)
+[23:23:53] [@.util.FileSaver.saveSync/INFO] Saving file E:\Rubbish\.hmcl\config\launcher-settings.json
+[23:24:01] [@.util.FileSaver.saveSync/INFO] Saving file E:\Rubbish\.hmcl\config\launcher-settings.json
+[23:24:02] [@.util.FileSaver.saveSync/INFO] Saving file E:\Rubbish\.hmcl\config\launcher-settings.json
+[23:24:18] [@.util.FileSaver.saveSync/INFO] Saving file E:\Rubbish\.hmcl\config\launcher-settings.json
+[23:24:30] [@.Launcher.stopApplication/INFO] Stopping application.
+	at java.base/java.lang.Thread.getStackTrace(Thread.java:2450)
+	at org.jackhuang.hmcl.Launcher.stopApplication(Launcher.java:386)
+	at org.jackhuang.hmcl.ui.decorator.Decorator.lambda$close$2(Decorator.java:287)
+	at javafx.graphics@21.0.8/javafx.animation.Animation.runHandler(Animation.java:1102)
+	at javafx.graphics@21.0.8/javafx.animation.Animation.finished(Animation.java:1096)
+	at javafx.graphics@21.0.8/javafx.animation.AnimationAccessorImpl.finished(AnimationAccessorImpl.java:49)
+	at javafx.graphics@21.0.8/com.sun.scenario.animation.shared.SingleLoopClipEnvelope.timePulse(SingleLoopClipEnvelope.java:107)
+	at javafx.graphics@21.0.8/javafx.animation.Animation.doTimePulse(Animation.java:1189)
+	at javafx.graphics@21.0.8/javafx.animation.Animation$1.lambda$timePulse$0(Animation.java:207)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400)
+	at javafx.graphics@21.0.8/javafx.animation.Animation$1.timePulse(Animation.java:206)
+	at javafx.graphics@21.0.8/com.sun.scenario.animation.AbstractPrimaryTimer.timePulseImpl(AbstractPrimaryTimer.java:343)
+	at javafx.graphics@21.0.8/com.sun.scenario.animation.AbstractPrimaryTimer$MainLoop.run(AbstractPrimaryTimer.java:266)
+	at javafx.graphics@21.0.8/com.sun.javafx.tk.quantum.QuantumToolkit.pulse(QuantumToolkit.java:588)
+	at javafx.graphics@21.0.8/com.sun.javafx.tk.quantum.QuantumToolkit.pulse(QuantumToolkit.java:572)
+	at javafx.graphics@21.0.8/com.sun.javafx.tk.quantum.QuantumToolkit.pulseFromQueue(QuantumToolkit.java:565)
+	at javafx.graphics@21.0.8/com.sun.javafx.tk.quantum.QuantumToolkit.lambda$runToolkit$11(QuantumToolkit.java:352)
+	at javafx.graphics@21.0.8/com.sun.glass.ui.InvokeLaterDispatcher$Future.run(InvokeLaterDispatcher.java:95)
+	at javafx.graphics@21.0.8/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics@21.0.8/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+[23:24:30] [@.task.Schedulers.shutdown/INFO] Shutting down executor services.
+[23:24:30] [@.util.FileSaver.saveSync/INFO] Saving file E:\Rubbish\.hmcl\state\launcher-state.json

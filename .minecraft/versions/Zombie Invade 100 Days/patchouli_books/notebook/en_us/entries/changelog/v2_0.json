@@ -1,0 +1,17 @@
+{
+  "name": "v2.0",
+  "icon": "quark:ancient_sign",
+  "category": "patchouli:changelog",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "title_text",
+      "title": "v2.0",
+      "text": "$(li)Upgrade to 1.20.1$(li)Add Wild Book (guide book)$(li)Add gameplay display$(li)Add coin system$(li)$(7)More mods/$$(li)Villager trading modification $(7)(see Wild Book)$(li)Add fixes to Spartan Chinese/$$(li)Guns changed from CGM to TACZ"
+    },
+    {
+      "type": "p_text",
+      "text": "$(br)$(li)$(7)Modify and optimise blood moon datapack/$$(li)Change the way to show day counts $(7)(every morning)"
+    }
+  ]
+}

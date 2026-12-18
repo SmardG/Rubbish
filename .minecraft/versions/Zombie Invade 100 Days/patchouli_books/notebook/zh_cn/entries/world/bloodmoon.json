@@ -1,0 +1,19 @@
+{
+  "name": "血月",
+  "icon": "biomesoplenty:eyebulb",
+  "category": "patchouli:world",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "entity",
+      "entity": "minecraft:zombie{HandItems:[{id:'spartanweaponry:netherite_greatsword',Count:1b,tag:{Enchantments:[{}]}},{}],ArmorItems:[{id:'minecraft:netherite_boots',Count:1b,tag:{Enchantments:[{}]}},{id:'minecraft:netherite_leggings',Count:1b,tag:{Enchantments:[{}]}},{id:'minecraft:netherite_chestplate',Count:1b,tag:{Enchantments:[{}]}},{id:'minecraft:netherite_helmet',Count:1b,tag:{Enchantments:[{}]}}]}",
+      "rotate": false,
+      "text": "$(4)$(l) 这将是一个可怕的夜晚.../$"
+    },
+    {
+      "type": "title_text",
+      "title": "血月机制",
+      "text": "$(li)首次发生在第 20~22 天，下次约在 10 天后，且逐渐提高频率，第 95~100 天将一定发生血月$(br)$(li)血月无法入睡跳过夜晚$(br)$(li)非血月期间跳过夜晚需要所有玩家睡觉$(br)$(li)若关闭晕影将会影响红色边框效果显示"
+    }
+  ]
+}

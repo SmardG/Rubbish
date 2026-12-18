@@ -1,0 +1,20 @@
+{
+  "name": "Start §2§l*",
+  "icon": "minecraft:iron_sword",
+  "category": "patchouli:info",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "p_text",
+      "text": "\"Clouds press low against the sky, a fierce wind carrying the stench of decay ravages the desolate wilderness. In the distance, the lostcity looms, eerie and ominous, shrouded in haze. Yet, within this deathly silence, a warm glow escapes from the edge of your vision. Perhaps there are villagers in the village, allies in this apocalypse...\""
+    },
+    {
+      "type": "p_text",
+      "text": "$(li)Game will start automatically and match the days in-world$(p)$(2)$(l)*/$ More information can now be viewed in the $(#095)$(l)Changelog/$ category (e.x. the evolution stage can be viewed in $(#095)$(l)$(l:v2_2)v2.2/$)"
+    },
+    {
+      "type": "p_text",
+      "text": "You may have noticed you're not empty-handed. Keep your items safe: $(br)$(l)$(li)Wild Book *1$(li)Wooden Sword *1$(li)Wooden Pickaxe *1$(li)Wooden Axe *1$(li)Cooked Beef *10$(li)Backpack *1"
+    }
+  ]
+}

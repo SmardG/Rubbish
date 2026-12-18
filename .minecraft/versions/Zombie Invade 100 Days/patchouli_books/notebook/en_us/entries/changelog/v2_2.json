@@ -1,0 +1,29 @@
+{
+  "name": "v2.2",
+  "icon": "quark:ancient_sign",
+  "category": "patchouli:changelog",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "title_text",
+      "title": "v2.2",
+      "text": "$(li)Add splash texts$(li)Modify game window icon$(li)$(7)Fix Day 1 being displayed as Day 2$(li)Fix day count splashing after Day 100/$$(li)Blood Moon: Change from an average occurrence every 10 days to gradually increasing frequency, with a guaranteed occurrence between Days 95~100"
+    },
+    {
+      "type": "p_text",
+      "text": "$(li)Smooth the fade-in and fade-out of the Blood Moon's red vignette effect$(li)The moon now turns red during Blood Moons$(li)Update TaCZ (new guns, attachments, and automatic reloading)$(li)Add gun enchantments$(li)$(7)Adjust villager trades and the Wilderness Guide to adaptive new content$(li)Add and supplement some missing Chinese translation/$"
+    },
+    {
+      "type": "p_text",
+      "text": "$(li)Change core mod \"Zombie Game\" to \"End of Days\" (modpack-adapted version)$(li)The highly anticipated new evolution mechanism:$(li2)Day $(#095)$(l)10/$ Awakening Evolution: Zombies develop rudimentary consciousness, target detection through walls, and start evolution$(li2)Day $(#292)$(l)20/$ Basic Evolution: They follow each other in groups and wear leather armor"
+    },
+    {
+      "type": "p_text",
+      "text": "$(li2)Day $(#490)$(l)30/$ Skill Evolution: They use shields, climb ladders, and wear iron armor$(li2)Day $(#680)$(l)40/$ Ranged Evolution: They wield bows, throw tridents, and wear golden armor$(li2)Day $(#870)$(l)50/$ Agility Evolution: They jump back and forth to close in on players and wear diamond armor$(li2)Day $(#a60)$(l)60/$ Construction Evolution: They place blocks"
+    },
+    {
+      "type": "p_text",
+      "text": "$(li2)Day $(#b50)$(l)70/$ Nether Evolution: They use ender pearls, gain immunity to campfires, magma blocks, and lava, and wear netherite armor$(li2)Day $(#c40)$(l)80/$ Digging Evolution: They break blocks and can no longer be trapped$(li2)Day $(#d30)$(l)90/$ Ultimate Evolution: They use TNT, ride phantoms, and self-destruct"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "v1.1",
+  "icon": "quark:ancient_sign",
+  "category": "patchouli:changelog",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "title_text",
+      "title": "v1.1",
+      "text": "$(li)$(7)这里是世界的起点"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Old Textures §2§l*",
+  "icon": "biomesoplenty:origin_grass_block",
+  "category": "patchouli:info",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "title_text",
+      "title": "Old Textures",
+      "text": "4 in total:$(p)$(2)$(l)*/$Better-Old-Netherack-1.0$(br) Quark Programmer Art$(br) [1.20.1]ProgrammerArtFix-rv2$(br) Programmer Art$(p)When entering the game for the first time, please $(l)check the above resourcepacks are loaded and arranged in the above order/$"
+    },
+    {
+      "type": "p_text",
+      "text": "$(br)$(li)In order to restore Minecraft 1.12 and make the world more in line with the context, the old resourcepack has been added$(p)$(2)$(l) */$ For new version of material has been added to modify netherrack. If other texture are still unacceptable, you can turn off these resourcepacks on the left."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "§lv2.3",
+  "icon": "quark:ancient_sign",
+  "category": "patchouli:changelog",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "title_text",
+      "title": "v2.3",
+      "text": "$(li)Slightly reduce zombie strength$(li)Hide items that can't be obtained/made$(li)Fix multiplayer won't get starter items$(li)Fix key binding name of mod End of Days$(li)Fix villager selling ammo stacks$(li)Fix after 100 days that$(li2)Blood moon still appears"
+    },
+    {
+      "type": "p_text",
+      "text": "$(li2)The game end prompt won't be displayed$(li)Blaze spawner will no longer break$(li)Significantly increase armor defense$(li)Change the initial three equipments$(li)Delete Store block recipe$(li)Wandering trader will no longer appear$(li)Hide infrequent and useless key bindings"
+    },
+    {
+      "type": "p_text",
+      "text": "$(li)Add and modify mods to optimize experience and performance$(li)Clean up redundant config files$(li)Strengthen villager guard$(li2)HP increased from 40 to 60$(li2)Player can open the guard's inventory and give equipment/follow commands$(li)Add new city building types and increase loot chest quantities$(li)Add new superflat preset (datapack)"
+    },
+    {
+      "type": "p_text",
+      "text": "$(li)Health bar display is now more concise$(li)Update TACZ$(li)Add more guide$(li)Improve Wild Book$(li2)Add more tips$(li2)Add changelog"
+    }
+  ]
+}

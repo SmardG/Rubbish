@@ -1,0 +1,13 @@
+{
+  "name": "v1.2",
+  "icon": "quark:ancient_sign",
+  "category": "patchouli:changelog",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "title_text",
+      "title": "v1.2",
+      "text": "$(li)添加服务端整合包$(7)（版本页面底部文件标注 server 处）$(li)移除 Enhanced Celestials 模组，因为已有数据包代替$(li)添加 Day Counter 模组，在快捷栏上方显示当前天数$(li)更新部分模组"
+    }
+  ]
+}

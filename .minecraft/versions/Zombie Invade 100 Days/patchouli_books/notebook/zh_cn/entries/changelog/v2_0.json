@@ -1,0 +1,13 @@
+{
+  "name": "v2.0",
+  "icon": "quark:ancient_sign",
+  "category": "patchouli:changelog",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "title_text",
+      "title": "v2.0",
+      "text": "$(li)升级至 1.20.1$(li)添加荒野手册指导书$(li)添加游戏过程显示$(li)添加钱币系统$(li)$(7)添加更多模组/$$(li)村民交易修改$(7)（见荒野手册）$(li)补充修复斯巴达汉化/$$(li)枪械由 CGM 改为 TACZ$(li)$(7)修改优化血月数据包/$$(li)修改天数显示方式$(7)（每天清晨）"
+    }
+  ]
+}

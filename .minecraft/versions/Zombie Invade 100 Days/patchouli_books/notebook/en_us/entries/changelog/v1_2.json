@@ -1,0 +1,13 @@
+{
+  "name": "v1.2",
+  "icon": "quark:ancient_sign",
+  "category": "patchouli:changelog",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "title_text",
+      "title": "v1.2",
+      "text": "$(li)Add server-side pack $(7)(file named by server, bottom of the version page)$(li)Removed Enhanced Celestials because there's datapack instead$(li)Add Day Counter to display the current days on the actionbar$(li)Update some mods"
+    }
+  ]
+}

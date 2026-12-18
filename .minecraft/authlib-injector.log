@@ -1,0 +1,4 @@
+Logging started at 2026-08-04T15:28:19.497207500Z
+[authlib-injector] [INFO] Version: 1.2.8
+[authlib-injector] [INFO] Authentication server: http://localhost:57591
+[authlib-injector] [WARNING] You are using HTTP protocol, which is INSECURE! Please switch to HTTPS if possible.

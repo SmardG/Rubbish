@@ -1,0 +1,6 @@
+{
+  "$schema": "https://schemas.glavo.site/hmcl/launcher-settings/1.0.0",
+  "commonDirectoryType": "DEFAULT",
+  "selectedGameDirectory": "game-directory:7105bc1f-490e-5e8c-878c-f5844c3d4bc3",
+  "defaultGameSettingsPreset": "game-settings-preset:01a246cd-a98c-7fe7-a351-8af13356e5a0"
+}

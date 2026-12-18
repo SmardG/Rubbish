@@ -1,0 +1,21 @@
+{
+  "name": "v2.1",
+  "icon": "quark:ancient_sign",
+  "category": "patchouli:changelog",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "title_text",
+      "title": "v2.1",
+      "text": "$(li)$(7)Fix re-entry days display reset$(li)Fix blood moon interface display$(li)Update gun mod and some other mods$(li)Add Wild Book Content/$$(li)Richer loot chest in overworld $(7)(gunpowder, paper, sugar cane, ores, coin bag)$(li)Stop zombie transform into drowned/$$(li)Villager guard get stronger"
+    },
+    {
+      "type": "p_text",
+      "text": "$(li)Coins dropped by mobs are now affected by looting, $(7)about 60 when no looting, 120 from looting III, unit: silver coins per 50 mobs/$$(li)Added mobs that dropped coins $(7)(drowned, zombie villager, zombified piglin, zoglin)/$$(li)Modify villager trades $(7)(sell ink sac and slime ball; increase the number of trade counts; reduce the selling price of some items; increase the recycling price of some items)"
+    },
+    {
+      "type": "p_text",
+      "text": "$(li)Add Bulk Villager Trading, Trade Uses$(li)Add Wild Book recipe$(li)Delete gunpowder recipe$(li)$(7)Remove Boosted Brightness and EMI Trades/$"
+    }
+  ]
+}

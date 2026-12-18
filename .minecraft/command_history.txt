@@ -1,0 +1,50 @@
+/effect give @s minecraft:fire_resistance infinite 255
+/effect give @s minecraft:night_vision infinite 255
+/give @s minecraft:iron_axe
+/give @s minecraft:iron_hoe
+/give @s minecraft:iron_pickaxe
+/effect give @s minecraft:night_vision infinite 255 false
+/give @s minecraft:iron_sword
+/effect give smard minecraft:luck
+/effect give smard minecraft:luck infinite 255 true
+/effect give @s minecraft:night_vision infinite 255 true
+/time add 500t
+/time set day
+/effect give smard minecraft:instant_health
+/effect give smard minecraft:instant_health 2 255
+/give smard minecraft:fishing_rod[minecraft:enchantments={luck_of_the_sea:255,lure:255}] 1
+/summon minecraft:tropical_fish ~ ~ ~
+/give @s minecraft:bow[minecraft:enchantments={power:255}] 1
+/summon minecraft:iron_golem ~ ~ ~
+/locate structure minecraft:village_plains
+/locate structure village
+/effect give @s minecraft:breath_of_the_nautilus infinite 3 true
+/effect clear @s
+/effect give @s minecraft:night_vision infinite 3 true
+/effect give @s minecraft:water_breathing infinite 3 true
+/effect give @s minecraft:night_vision infinite 3 true
+/give @s minecraft:arrow 128
+/give @s minecraft:bow[minecraft:enchantments={power:255)] 1
+/give @s minecraft:bow[minecraft:enchantments={power:255}] 1
+/effect give @s minecraft:night_vision infinite 3 true
+/time set day
+/effect give @s minecraft:fire_resistance infinite 3 true
+/effect give @s minecraft:night_vision infinite 3 true
+/effect give @s minecraft:fire_resistance infinite 3 true
+/give @s minecraft:netherite_sword[minecraft:enchantments={sharpness:255}] 1
+/give @s minecraft:netherite_sword[minecraft:enchantments={sharpness:255,looting:255}] 1
+/seed
+/kill @e[type=minecraft:piglin_brute]
+/locate structure minecraft:nether_fossil
+/locate structure minecraft:fortress
+/tp @s -416 ~ 256
+/effect give @s minecraft:fire_resistance infinite 4 true
+/effect give @s minecraft:night_vision infinite 4 true
+/give @s minecraft:rotten_flesh 128
+/give @s minecraft:rotten_flesh 256
+/time set day
+/effect give @s minecraft:instant_health infinite 255
+/effect clear @s minecraft:instant_health
+/time set day
+/effect give @s minecraft:fire_resistance infinite
+/effect give @s minecraft:night_vision infinite
